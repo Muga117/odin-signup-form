@@ -1,0 +1,240 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+@font-face {
+    font-family: 'norseregular';
+    src: url('assets/fonts/norse-webfont.woff2') format('woff2'),
+         url('assets/fonts/norse-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'norsebold';
+    src: url('assets/fonts/norsebold-webfont.woff2') format('woff2'),
+         url('assets/fonts/norsebold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Acumin Pro';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Acumin Pro'), url('assets/fonts/Acumin-RPro.woff') format('woff');
+}
+    
+
+@font-face {
+    font-family: 'Acumin Pro Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Acumin Pro Italic'), url('assets/fonts/Acumin-ItPro.woff') format('woff');
+}
+    
+
+@font-face {
+    font-family: 'Acumin Pro Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Acumin Pro Bold'), url('assets/fonts/Acumin-BdPro.woff') format('woff');
+}
+    
+
+@font-face {
+    font-family: 'Acumin Pro Bold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Acumin Pro Bold Italic'), url('assets/fonts/Acumin-BdItPro.woff') format('woff');
+}
+
+body {
+    display: flex;
+    font-family: "Acumin Pro";
+}
+
+.background {
+    background-image: url("assets/halie-west-25xggax4bSA-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.logo {
+    background-color: rgba(0,0,0,0.5);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    bottom: 523px;
+    align-items: center;
+    padding: 10px;
+}
+
+.odin-logo {
+    width: 5em;
+}
+
+.odin-text {
+    font: 5em "norsebold", sans-serif;
+}
+
+.caption {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.caption a {
+    color: white;
+}
+
+.sign-up {
+    display: flex;
+    flex-direction: column;
+    flex-basis: auto;
+    flex-grow: 1;
+}
+
+.description,
+.create-acc {
+    background-color: #F9FAFB;
+}
+
+.description, .form-container, .create-acc {
+    padding-left: 40px;
+}
+
+.description, .create-acc {
+    flex-basis: auto;
+    flex-grow: 1;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-caption {
+    font-weight: 600;
+    font-size: 1.5em;
+    margin-top: 16px;
+}
+
+.form-details {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    margin-bottom: 20px;
+}
+
+.data {
+    margin-bottom: 15px;
+    margin-right: 40px;
+    font-size: 0.8em;
+}
+
+.description {
+    font-weight: 600;
+    font-size: 1.45em;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 20px;
+    line-height: 1.2em;
+}
+
+.description p:last-child {
+    margin-bottom: 50px;
+}
+
+.create-acc {
+    font-size: 1.1em;
+}
+
+.create-acc-btn {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 1em;
+    background-color:#596D48;
+    color: white;
+    border: none;
+    border-radius: 0.4em;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-weight: bold;
+}
+
+.create-acc a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+input {
+    width: 15em;
+    height: 1.7em;
+    border-color: #E5E7EB;
+}
+
+input:user-invalid {
+    border-color: rgba(255, 6, 6, 1);
+}
+
+
+input:focus {
+    outline: none;
+    border: 2px solid rgb(91, 91, 223);
+}
