@@ -6,7 +6,66 @@
     <title>Sign Up Form</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
+<body> 
+    <div class="background">
+        <div class="logo">
+            <img class="odin-logo" src="assets/odin-lined.png">
+            <p class="odin-text">ODIN</p>
+        </div>
+        <div class="caption">
+            <p>Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank">Unsplash</a></p>
+        </div>
+    </div>
+    <div class="sign-up">
+        <div class="description">
+            <p>This is not a real online service! You know you need something<br/> like this in your real life to help you realize your deepest dreams.<br/>
+                Sign up now to get started.</p>
+            <p>You <span style="font-style:italic"> know </span> you want to.</p>
+        </div>
+        <div class="form-container">
+            <div class="form-caption">
+                <h1>Let's do this!</h1>
+            </div>
+            <div class="form-details">
+                <form id="createAcc" action="#" method="POST"></form>
+                <div class="data">
+                    <label for="first_name">FIRST NAME</label><br/>
+                    <input type="text" id="first_name" name="first_name"><br/>
+                </div>
+
+                <div class="data">
+                    <label for="last_name">LAST NAME</label><br/>
+                    <input type="text" id="last_name" name="last_name"><br/>
+                </div>
+
+                <div class="data">
+                    <label for="email">EMAIL</label><br/>
+                    <input type="email" id="email" name="email"><br/>    
+                </div>
+
+                <div class="data">
+                    <label for="phone_number">PHONE NUMBER</label><br/>
+                    <input type="tel" id="phone_number" name="phone_number"><br/>
+                </div>
+
+                <div class="data">
+                    <label for="password">PASSWORD</label><br/>
+                    <input type="password" id="password" name="password" required><br/>   
+                </div>
+
+                <div class="data">
+                    <label for="confirm_password">CONFIRM PASSWORD</label><br/>
+                    <input type="password" id="confirm_password" name="confirm_password" required><br/>   
+                </div>
+                </form>
+            </div>   
+        </div>
+
+        <div class="create-acc">
+            <button form="createAcc" type="submit" class="create-acc-btn">Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+        </div>
+    </div>
+
 </body>
 </html>
